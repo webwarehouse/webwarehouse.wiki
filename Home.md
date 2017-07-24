@@ -7,3 +7,5 @@
 [Описание](https://github.com/webwarehouse/webwarehouse/wiki/Description)
 
 [Работники](https://github.com/webwarehouse/webwarehouse/wiki/Workers)
+
+[Отделы](https://github.com/webwarehouse/webwarehouse/wiki/Department)
